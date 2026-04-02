@@ -1,0 +1,25 @@
+# 忽略 Visual Studio 的缓存文件夹
+.vs/
+
+# 忽略所有编译输出的文件夹
+Debug/
+Release/
+x64/
+x86/
+
+# 忽略编译产生的临时文件和最终程序
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.lib
+*.dll
+*.tlog
+*.log
+*.idb
+*.recipe
+*.lastbuildstate
+
+# 忽略用户个人的本地项目配置
+*.user
+*.vcxproj.user
